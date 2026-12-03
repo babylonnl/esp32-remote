@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 760" font-family="Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1250" height="760" fill="#fdfdfb"/>
+  <text x="30" y="40" font-size="24" font-weight="bold">ESP32-C6 Remote — Schets 03: kop in detail + voet (schaal 4 px = 1 mm)</text>
+  <text x="30" y="64" font-size="14" fill="#444">Uitsparing met ESP · wedge-USB-doorgevoer · achterpaneel met heatsets · voet met 2× 18650 en schuifdeksel</text>
+
+  <!-- ===== 1: DOORSNEDE KOP langs het geschuinde vlak ===== -->
+  <g>
+    <text x="110" y="110" font-size="17" font-weight="bold" fill="#222">1 — Doorsnede kop (loodrecht op het 45° vlak)</text>
+    <g transform="translate(230,380) rotate(-45) scale(4)">
+      <!-- kop massa -->
+      <polygon points="-1,0 52,0 52,14.4 52,14.4 -1,14.4" fill="#f6f3ec" stroke="#222" stroke-width="0.6"/>
+      <!-- achterpaneel -->
+      <rect x="-1" y="14.4" width="53" height="3" fill="#e8e2d4" stroke="#222" stroke-width="0.6"/>
+      <circle cx="8" cy="15.9" r="1.7" fill="#fff" stroke="#222" stroke-width="0.5"/>
+      <circle cx="40" cy="15.9" r="1.7" fill="#fff" stroke="#222" stroke-width="0.5"/>
+      <!-- pocket (dashed) -->
+      <rect x="0" y="0" width="46.5" height="12" fill="none" stroke="#888" stroke-width="0.4" stroke-dasharray="1.5,1"/>
+      <!-- ribben -->
+      <rect x="4" y="10" width="5" height="2" fill="#ddd6c6" stroke="#222" stroke-width="0.4"/>
+      <rect x="37" y="10" width="5" height="2" fill="#ddd6c6" stroke="#222" stroke-width="0.4"/>
+      <!-- ESP bord -->
+      <rect x="1" y="1" width="44.5" height="9" fill="#cfe3f5" stroke="#369" stroke-width="0.5"/>
+      <!-- actief scherm -->
+      <line x1="7" y1="1" x2="40" y2="1" stroke="#123" stroke-width="0.8"/>
+      <!-- USB connector -->
+      <rect x="-1.5" y="3.5" width="2.5" height="3.5" fill="#369" stroke="#123" stroke-width="0.4"/>
+      <!-- antenne zone -->
+      <rect x="41" y="1" width="4.5" height="9" fill="#ffe9c9" stroke="#a80" stroke-width="0.4" stroke-dasharray="1,0.6"/>
+    </g>
+    <!-- USB kabel -->
+    <polyline points="150,470 176,440 196,416" fill="none" stroke="#c22" stroke-width="2.2" stroke-dasharray="7,5"/>
+  </g>
+  <g font-size="13" fill="#333">
+    <text x="330" y="200" fill="#369" font-weight="bold">pocket 46,5 × 12 diep</text>
+    <text x="330" y="218" fill="#369">bord 44,5 × 24,55 · scherm ±1 mm verzonken</text>
+    <text x="330" y="236" fill="#369">ribben 2 mm · achterwand 2,4</text>
+    <text x="330" y="262" fill="#123">— actief scherm 32,8 langs de as</text>
+    <text x="330" y="288" fill="#a80">antenne bovenaan het bord:</text>
+    <text x="330" y="306" fill="#a80">lip daar dun (≤2 mm), geen metaal</text>
+    <text x="330" y="332" fill="#222">achterpaneel los, 4× M3 heatset</text>
+    <text x="330" y="350" fill="#222">→ bord inklemmen + RESET/BOOT gaatjes</text>
+    <text x="330" y="376" fill="#c22">wedge-uitsparing onderin (hier links):</text>
+    <text x="330" y="394" fill="#c22">opening door de volledige diepte,</text>
+    <text x="330" y="412" fill="#c22">alleen bij de connector ±17 breed</text>
+    <text x="150" y="500" fill="#c22">USB-C kabel</text>
+  </g>
+
+  <!-- ===== 2: AANZICHT OP HET 45° VLAK ===== -->
+  <g>
+    <text x="560" y="110" font-size="17" font-weight="bold" fill="#222">2 — Aanzicht op het geschuinde vlak</text>
+    <rect x="600" y="150" width="208" height="234" rx="14" fill="#f6f3ec" stroke="#222" stroke-width="2.5"/>
+    <rect x="651" y="196" width="106" height="186" rx="6" fill="#cfe3f5" stroke="#369" stroke-width="1.6"/>
+    <rect x="655" y="200" width="98" height="178" fill="#b7d4ee" stroke="#369" stroke-width="1.2"/>
+    <rect x="669" y="221" width="70" height="131" fill="none" stroke="#123" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <rect x="680" y="382" width="50" height="10" fill="#369"/>
+    <rect x="670" y="366" width="68" height="18" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <text x="666" y="378" font-size="10" fill="#888">USB</text>
+    <text x="672" y="240" font-size="10" fill="#a80">◄ antenne</text>
+  </g>
+  <g font-size="13" fill="#333">
+    <text x="830" y="200" fill="#222">kop 52 breed × 58,5 langs het vlak</text>
+    <text x="830" y="218" fill="#369">opening 26,5 × 46,5 (portret!)</text>
+    <text x="830" y="236" fill="#123">stippellijn = actief scherm 17,6 × 32,8</text>
+    <text x="830" y="260" fill="#888">USB-uitsparing onderin: ±17 breed,</text>
+    <text x="830" y="278" fill="#888">niet over de volle breedte van de kop</text>
+    <text x="830" y="302" fill="#a80">antenne-einde bord bovenin de uitsparing</text>
+  </g>
+
+  <!-- ===== 3: LANGSDOORSNEDE VOET ===== -->
+  <g>
+    <text x="560" y="440" font-size="17" font-weight="bold" fill="#222">3 — Langsdoorsnede voet</text>
+    <rect x="600" y="470" width="176" height="288" rx="10" fill="#f6f3ec" stroke="#222" stroke-width="2.5"/>
+    <rect x="612" y="482" width="152" height="276" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6,4"/>
+    <rect x="622" y="486" width="72" height="261" rx="5" fill="#f3e6c8" stroke="#a80" stroke-width="1.6"/>
+    <rect x="700" y="486" width="72" height="261" rx="5" fill="#f3e6c8" stroke="#a80" stroke-width="1.6"/>
+    <!-- contactveren -->
+    <polyline points="646,747 652,739 658,747 664,739 670,747" fill="none" stroke="#a80" stroke-width="1.4"/>
+    <polyline points="724,747 730,739 736,747 742,739 748,747" fill="none" stroke="#a80" stroke-width="1.4"/>
+    <!-- schuifdeksel -->
+    <rect x="596" y="750" width="184" height="12" fill="#e8e2d4" stroke="#222" stroke-width="1.6"/>
+    <rect x="608" y="716" width="8" height="34" fill="none" stroke="#888" stroke-width="1.2"/>
+    <rect x="760" y="716" width="8" height="34" fill="none" stroke="#888" stroke-width="1.2"/>
+    <line x1="560" y1="756" x2="596" y2="756" stroke="#c22" stroke-width="1.6"/>
+    <polygon points="596,751 596,761 586,756" fill="#c22"/>
+  </g>
+  <g font-size="13" fill="#333">
+    <text x="830" y="500" fill="#222">voet 44 × 72 · holte 38 breed</text>
+    <text x="830" y="518" fill="#a80">2× 18650 (Ø18 × 65,3), as verticaal</text>
+    <text x="830" y="536" fill="#a80">contactveren op het deksel</text>
+    <text x="830" y="560" fill="#222">schuifdeksel glijdt in rails,</text>
+    <text x="830" y="578" fill="#222">vanaf de onderkant open (pijl)</text>
+    <text x="830" y="602" fill="#888">BMS-print + (optie) MAX17048</text>
+    <text x="830" y="620" fill="#888">komen boven de cellen, in de nek</text>
+  </g>
+
+  <!-- ===== 4: NEK — DRAADDOORVOER ===== -->
+  <g>
+    <text x="100" y="560" font-size="17" font-weight="bold" fill="#222">4 — Nek</text>
+    <polygon points="110,590 220,590 250,620 110,620" fill="#f6f3ec" stroke="#222" stroke-width="2"/>
+    <rect x="110" y="620" width="150" height="60" rx="8" fill="#f6f3ec" stroke="#222" stroke-width="2"/>
+    <circle cx="185" cy="620" r="16" fill="#fff" stroke="#222" stroke-width="1.6"/>
+    <rect x="130" y="596" width="34" height="22" fill="#cfe3f5" stroke="#369" stroke-width="1"/>
+    <rect x="196" y="596" width="34" height="22" fill="#cfe3f5" stroke="#369" stroke-width="1"/>
+  </g>
+  <g font-size="13" fill="#333">
+    <text x="110" y="712" fill="#333">draadkanaal Ø8 door de nek · BMS links, MAX17048 rechts (bereikbaar via deksel)</text>
+  </g>
+
+  <!-- ===== NOTITIES ===== -->
+  <g font-size="13" fill="#333">
+    <text x="600" y="700" font-weight="bold" fill="#222">Notities schets 03:</text>
+    <text x="600" y="720">• Bord klemmen: achterpaneel drukt het bord op de ribben in de uitsparing; scherm blijft ±1 mm verzonken.</text>
+    <text x="600" y="740">• Wedge-vorm in CAD aftrimeren op de echte USB-C stekker (1 mm speling). Materiaal: PETG of ASA.</text>
+  </g>
+</svg>
